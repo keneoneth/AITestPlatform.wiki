@@ -32,8 +32,8 @@ The test platform is comprised of 5 components and each component has its own fo
 # Setup
 * Intall python libraries
 `pip install -r requirements`
-* Add env. Variables
-`Source setup.sh`
+* Add env. variables
+`source setup.sh`
 
 # Test run
 The python command-line interface for the test platform is the run_aitest.py script stored under the AITestPlatform directory. You may use `python run_aitest.py --help` or `aitest --help` to take a look at the options available.
