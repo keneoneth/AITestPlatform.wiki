@@ -25,7 +25,7 @@ The test platform is comprised of 5 components and each component has its own fo
 * Consists of testcase Python scripts to be executed for training/testing
 * Defines how input data is loaded, loss function, optimizer, training/testing/fine-tuning process, and what performance info. is collected by the output report  
 ## iv) testrun
-* Consists of toml files that lists out the combination of dataset,model,testcase to be run
+* Consists of toml files that list out the combination of dataset,model,testcase to be run
 ## v) results
 * Results will be available under this folder, which consists of a json report of performance stats (e.g. accurarcy, precision, etc.), possible wrongly classified / sample images, and most importantly, model files (e.g. tf/h5 format)
 
