@@ -3,7 +3,7 @@ AITestPlaform is built as an easy-to-use training/testing/fine-tuning plaform fo
 
 # Architecture
 The test platform is comprised of 5 components and each component has its own folder in the main directory:
-The test platform is comprised of 5 components and each component has its own folder in the main directory:
+
 ## i) datasets 
 * Consists of dataset to be used (currently support mnist/cifar-10)
 * Each dataset has a custom_load.py file that defines how input data can be retrieved during training/testing
