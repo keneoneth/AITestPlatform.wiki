@@ -96,6 +96,6 @@ out_format = ["json"]      # output format, only json supported for now
 `aitest -t testrun/demo_mnist_testrun.toml --train --test`
 
 
-* You may take a look at testcase/demo_testcase.py to check how the training and testing are done
+* Please refer to testcase/demo_testcase.py to check how the training and testing are done
 
 * The training & testing results are available under results/DemoMNISTExample/
