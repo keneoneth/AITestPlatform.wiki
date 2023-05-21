@@ -30,10 +30,16 @@ The test platform is comprised of 5 components and each component has its own fo
 * Results will be available under this folder, which consists of a json report of performance stats (e.g. accurarcy, precision, etc.), possible wrongly classified / sample images, and most importantly, model files (e.g. tf/h5 format)
 
 # Setup
-* Intall python libraries
+* Install python libraries
 `pip install -r requirements`
 * Add env. variables
 `source setup.sh`
+
+* Prepare datasets
+please refer to  
+- https://github.com/keneoneth/AITestPlatform/tree/master/datasets/cifar  
+- https://github.com/keneoneth/AITestPlatform/tree/master/datasets/mnist  
+for getting the datasets ready 
 
 # Test run
 The python command-line interface for the test platform is the run_aitest.py script stored under the AITestPlatform directory. You may use `python run_aitest.py --help` or `aitest --help` to take a look at the options available.
